@@ -8,8 +8,8 @@
 - [Device Support and Testing](POPSLoader-Device-Support)
 
 The [historical POPStarter wiki](https://nathanneurotic.github.io/POPSLoader/wiki/index.html)
-is maintained separately. POPSLoader 1.4.4 is the latest stable release;
-Ember remains hardware-unverified in the rolling development channel.
+is maintained separately. POPSLoader 1.4.5 is the latest stable release;
+Ember is included and remains hardware-unverified.
 
 [RiptOPL](https://github.com/NathanNeurotic/RiptOPL) · [Launchstation](https://github.com/NathanNeurotic/Launchstation) · [PS2-Servers](https://github.com/NathanNeurotic/PS2-Servers) · [launcHER](https://github.com/NathanNeurotic/launcHER) · [Simple-Media-System](https://github.com/NathanNeurotic/Simple-Media-System) · **POPSLoader**
 
